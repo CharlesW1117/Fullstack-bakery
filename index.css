@@ -1,0 +1,78 @@
+h1 {
+  font-size: 2.25rem;
+  font-family: "Georgia", serif;
+  font-weight: bold;
+  color: #990202;
+}
+.brand {
+  font-size: 2.25rem;
+  font-family: "Georgia", serif;
+  font-weight: bold;
+  color: #961010;
+  white-space: nowrap;
+}
+p {
+  color: #750312;
+  line-height: 1.6;
+}
+blockquote {
+  color: #692004;
+  font-family: "Georgia", cursive;
+  background-color: #f0fdf4;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+nav ul {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  gap: 1.5rem;
+}
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+main {
+  flex-grow: 1;
+  display: flex;
+  padding: 2rem;
+  gap: 2rem;
+}
+aside ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background-color: #750808;
+  padding: 1.5rem;
+  width: fit-content;
+  border-radius: 0.5rem;
+  list-style: none;
+}
+aside ul li {
+  background-color: #961010;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+}
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #444;
+  color: #ffffff;
+  border-top: 1px solid #ddd;
+}
